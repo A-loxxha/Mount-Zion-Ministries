@@ -1,3 +1,5 @@
+import logo from "../assets/alpha.png"
+
 export default function Hero(){
     return(
         <section className="hero">
@@ -37,6 +39,7 @@ export default function Hero(){
                     <h1>Welcome To Mount Zion Ministries</h1>
                     <p className="mt-3 mb-4">Connecting people with God</p>
                 </div>
+                <img src={logo} alt="" />
             </div>
         </section>
 )

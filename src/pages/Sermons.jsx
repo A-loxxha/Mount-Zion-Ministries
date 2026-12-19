@@ -6,14 +6,24 @@ import 'swiper/css';
 import 'swiper/css/effect-coverflow';
 import 'swiper/css/pagination';
 
+import bish from "../assets/bish.png"
+import Rev from "../assets/Rev.jpg"
+import kibs from "../assets/kibs.png"
+import jamo from "../assets/jamo.jpg"
+
+const Bish = bish
+const RevR = Rev
+const Kibs = kibs
+const Jamo = jamo
+
 const sermons = [
-  { id: 1, series: 'Faith Series', title: 'Walking by Faith, Not by Sight', speaker: 'Bishop Kiarie', date: '13 Dec 2026', image: 'https://picsum.photos/id/1015/600/800', link: '#' },
-  { id: 2, series: 'Grace Series', title: 'Sufficient Grace', speaker: 'Reverend Jane', date: '6 Dec 2026', image: 'https://picsum.photos/id/1018/600/800', link: '#' },
-  { id: 3, series: 'Prayer Series', title: 'The Power of Persistent Prayer', speaker: 'Reverend James', date: '29 Nov 2026', image: 'https://picsum.photos/id/1039/600/800', link: '#' },
-  { id: 4, series: 'Purpose Series', title: 'Running Your Race', speaker: 'Pastor Kibe', date: '22 Nov 2026', image: 'https://picsum.photos/id/1043/600/800', link: '#' },
+  { id: 1, series: 'Faith Series', title: 'Walking by Faith, Not by Sight', speaker: 'Bishop Kiarie', date: '13 Dec 2026', image: Bish, link: '#' },
+  { id: 2, series: 'Grace Series', title: 'Sufficient Grace', speaker: 'Reverend Jane', date: '6 Dec 2026', image: RevR, link: '#' },
+  { id: 3, series: 'Prayer Series', title: 'The Power of Persistent Prayer', speaker: 'Reverend James', date: '29 Nov 2026', image: Jamo, link: '#' },
+  { id: 4, series: 'Purpose Series', title: 'Running Your Race', speaker: 'Pastor Kibe', date: '22 Nov 2026', image: Kibs, link: '#' },
   { id: 5, series: 'Faith Series', title: 'Hope in Difficult Seasons', speaker: 'Pastor Mwangi', date: '15 Nov 2026', image: 'https://picsum.photos/id/1050/600/800', link: '#' },
-  { id: 6, series: 'Family Series', title: 'Building a Home on the Rock', speaker: 'Bishop Kiarie', date: '8 Nov 2026', image: 'https://picsum.photos/id/1062/600/800', link: '#' },
-  { id: 7, series: 'Worship Series', title: 'A Heart of Thanksgiving', speaker: 'Reverend James', date: '1 Nov 2026', image: 'https://picsum.photos/id/1074/600/800', link: '#' },
+  { id: 6, series: 'Family Series', title: 'Building a Home on the Rock', speaker: 'Bishop Kiarie', date: '8 Nov 2026', image: Bish, link: '#' },
+  { id: 7, series: 'Worship Series', title: 'A Heart of Thanksgiving', speaker: 'Reverend James', date: '1 Nov 2026', image: Jamo, link: '#' },
 ];
 
 export default function Sermons() {
