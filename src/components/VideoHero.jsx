@@ -16,7 +16,7 @@ export default function VideoHero() {
       <video
         ref={videoRef}
         className="video-hero__video"
-        src="/videos/hero.mp4"
+        src={`${import.meta.env.BASE_URL}videos/hero.mp4`}
         poster="/videos/churchZion.jpg"
         autoPlay
         muted
